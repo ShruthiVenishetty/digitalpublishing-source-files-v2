@@ -1,0 +1,104 @@
+[
+  {
+    "log_id": "LOG-20260419-9001",
+    "batch_id": "BATCH_20260419_LOG_001",
+    "source_system": "READER_APP",
+    "file_name": "access_logs_20260419_100000.json",
+
+    "user_email": "michael.johnson@gmail.com",
+    "product_slug": "bhagavad-gita",
+
+    "action_name": "READ",
+    "access_result": "SUCCESS",
+
+    "ip_address": "192.168.1.10",
+    "device_type": "MOBILE",
+
+    "logged_at": "2026-04-19T10:00:00Z"
+  },
+  {
+    "log_id": "LOG-20260419-9002",
+    "batch_id": "BATCH_20260419_LOG_001",
+    "source_system": "READER_APP",
+    "file_name": "access_logs_20260419_100000.json",
+
+    "user_email": "emily.davis@yahoo.com",
+    "product_slug": "shiva-puranam",
+
+    "action_name": "READ",
+    "access_result": "SUCCESS",
+
+    "ip_address": "192.168.1.12",
+    "device_type": "TABLET",
+
+    "logged_at": "2026-04-19T10:02:00Z"
+  },
+  {
+    "log_id": "LOG-20260419-9003",
+    "batch_id": "BATCH_20260419_LOG_001",
+    "source_system": "READER_APP",
+    "file_name": "access_logs_20260419_100000.json",
+
+    "user_email": "olivia.white@gmail.com",
+    "product_slug": "yoga-secrets",
+
+    "action_name": "READ",
+    "access_result": "DENIED_REFUNDED",
+
+    "ip_address": "192.168.1.25",
+    "device_type": "LAPTOP",
+
+    "logged_at": "2026-04-19T11:10:00Z"
+  },
+  {
+    "log_id": "LOG-20260419-9004",
+    "batch_id": "BATCH_20260419_LOG_001",
+    "source_system": "READER_APP",
+    "file_name": "access_logs_20260419_100000.json",
+
+    "user_email": "james.lewis@gmail.com",
+    "product_slug": "shiva-puranam",
+
+    "action_name": "READ",
+    "access_result": "DENIED_EXPIRED",
+
+    "ip_address": "192.168.1.40",
+    "device_type": "MOBILE",
+
+    "logged_at": "2026-04-19T10:05:00Z"
+  },
+  {
+    "log_id": "LOG-20260419-9005",
+    "batch_id": "BATCH_20260419_LOG_001",
+    "source_system": "READER_APP",
+    "file_name": "access_logs_20260419_100000.json",
+
+    "user_email": "david.harris@yahoo.com",
+    "product_slug": "bhagavad-gita",
+
+    "action_name": "DOWNLOAD",
+    "access_result": "DENIED_DRM",
+
+    "ip_address": "192.168.1.30",
+    "device_type": "LAPTOP",
+
+    "logged_at": "2026-04-19T10:07:00Z"
+  },
+  {
+    "log_id": "LOG-20260419-9006",
+    "batch_id": "BATCH_20260419_LOG_001",
+    "source_system": "READER_APP",
+    "file_name": "access_logs_20260419_100000.json",
+
+    "user_email": "david.harris@yahoo.com",
+    "product_slug": "upanishads",
+
+    "action_name": "DOWNLOAD",
+    "access_result": "SUCCESS",
+
+    "ip_address": "192.168.1.30",
+    "device_type": "LAPTOP",
+
+    "logged_at": "2026-04-19T10:08:00Z"
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "order_reference": "ORD-20260419-1001",
+    "batch_id": "BATCH_20260419_ORD_001",
+    "source_system": "WEB_CHECKOUT",
+    "file_name": "checkout_orders_20260419_091500.json",
+    "ordered_at": "2026-04-19T09:15:00Z",
+    "order_status": "PAID",
+    "order_total_amount": 20.00,
+    "user": {
+      "email": "michael.johnson@gmail.com",
+      "full_name": "Michael Johnson",
+      "user_status": "ACTIVE",
+      "email_verified": true,
+      "user_created_at": "2026-04-01T10:00:00Z",
+      "user_updated_at": "2026-04-10T09:00:00Z"
+    },
+    "items": [
+      {
+        "product_slug": "bhagavad-gita",
+        "product_title_snapshot": "Bhagavad Gita",
+        "quantity": 1,
+        "unit_price": 20.00
+      }
+    ]
+  },
+  {
+    "order_reference": "ORD-20260419-1002",
+    "batch_id": "BATCH_20260419_ORD_001",
+    "source_system": "MOBILE_APP",
+    "file_name": "checkout_orders_20260419_091500.json",
+    "ordered_at": "2026-04-19T09:18:00Z",
+    "order_status": "PAID",
+    "order_total_amount": 25.00,
+    "user": {
+      "email": "emily.davis@yahoo.com",
+      "full_name": "Emily Davis",
+      "user_status": "ACTIVE",
+      "email_verified": true,
+      "user_created_at": "2026-04-02T11:00:00Z",
+      "user_updated_at": "2026-04-12T08:30:00Z"
+    },
+    "items": [
+      {
+        "product_slug": "shiva-puranam",
+        "product_title_snapshot": "Shiva Puranam",
+        "quantity": 1,
+        "unit_price": 25.00
+      }
+    ]
+  },
+  {
+    "order_reference": "ORD-20260419-1003",
+    "batch_id": "BATCH_20260419_ORD_001",
+    "source_system": "WEB_CHECKOUT",
+    "file_name": "checkout_orders_20260419_091500.json",
+    "ordered_at": "2026-04-19T09:21:00Z",
+    "order_status": "FAILED",
+    "order_total_amount": 18.00,
+    "user": {
+      "email": "sarah.anderson@gmail.com",
+      "full_name": "Sarah Anderson",
+      "user_status": "ACTIVE",
+      "email_verified": true,
+      "user_created_at": "2026-04-03T12:00:00Z",
+      "user_updated_at": "2026-04-15T07:45:00Z"
+    },
+    "items": [
+      {
+        "product_slug": "upanishads",
+        "product_title_snapshot": "Upanishads",
+        "quantity": 1,
+        "unit_price": 18.00
+      }
+    ]
+  },
+  {
+    "order_reference": "ORD-20260419-1004",
+    "batch_id": "BATCH_20260419_ORD_001",
+    "source_system": "WEB_CHECKOUT",
+    "file_name": "checkout_orders_20260419_091500.json",
+    "ordered_at": "2026-04-19T09:25:00Z",
+    "order_status": "PAID",
+    "order_total_amount": 38.00,
+    "user": {
+      "email": "david.harris@yahoo.com",
+      "full_name": "David Harris",
+      "user_status": "ACTIVE",
+      "email_verified": true,
+      "user_created_at": "2026-04-04T09:30:00Z",
+      "user_updated_at": "2026-04-14T10:00:00Z"
+    },
+    "items": [
+      {
+        "product_slug": "bhagavad-gita",
+        "product_title_snapshot": "Bhagavad Gita",
+        "quantity": 1,
+        "unit_price": 20.00
+      },
+      {
+        "product_slug": "upanishads",
+        "product_title_snapshot": "Upanishads",
+        "quantity": 1,
+        "unit_price": 18.00
+      }
+    ]
+  },
+  {
+    "order_reference": "ORD-20260419-1005",
+    "batch_id": "BATCH_20260419_ORD_001",
+    "source_system": "MOBILE_APP",
+    "file_name": "checkout_orders_20260419_091500.json",
+    "ordered_at": "2026-04-19T09:28:00Z",
+    "order_status": "REFUNDED",
+    "order_total_amount": 15.00,
+    "user": {
+      "email": "olivia.white@gmail.com",
+      "full_name": "Olivia White",
+      "user_status": "ACTIVE",
+      "email_verified": true,
+      "user_created_at": "2026-04-05T08:45:00Z",
+      "user_updated_at": "2026-04-16T09:15:00Z"
+    },
+    "items": [
+      {
+        "product_slug": "yoga-secrets",
+        "product_title_snapshot": "Yoga Secrets",
+        "quantity": 1,
+        "unit_price": 15.00
+      }
+    ]
+  },
+  {
+    "order_reference": "ORD-20260419-1006",
+    "batch_id": "BATCH_20260419_ORD_001",
+    "source_system": "WEB_CHECKOUT",
+    "file_name": "checkout_orders_20260419_091500.json",
+    "ordered_at": "2026-04-19T09:32:00Z",
+    "order_status": "PENDING",
+    "order_total_amount": 25.00,
+    "user": {
+      "email": "james.lewis@gmail.com",
+      "full_name": "James Lewis",
+      "user_status": "ACTIVE",
+      "email_verified": true,
+      "user_created_at": "2026-04-06T07:15:00Z",
+      "user_updated_at": "2026-04-18T06:50:00Z"
+    },
+    "items": [
+      {
+        "product_slug": "shiva-puranam",
+        "product_title_snapshot": "Shiva Puranam",
+        "quantity": 1,
+        "unit_price": 25.00
+      }
+    ]
+  }
+]

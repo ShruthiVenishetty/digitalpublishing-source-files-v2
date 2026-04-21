@@ -1,0 +1,110 @@
+[
+  {
+    "entitlement_id": "ENT-20260419-5001",
+    "batch_id": "BATCH_20260419_ENT_001",
+    "source_system": "ORDER_SERVICE",
+    "file_name": "entitlements_20260419_093000.json",
+
+    "user_email": "michael.johnson@gmail.com",
+    "product_slug": "bhagavad-gita",
+    "asset_name": "Gita v2",
+    "version_number": 2,
+
+    "entitlement_status": "ACTIVE",
+    "granted_at": "2026-04-19T09:15:45Z",
+    "revoked_at": null,
+    "access_until": null,
+
+    "drm_enabled": true
+  },
+  {
+    "entitlement_id": "ENT-20260419-5002",
+    "batch_id": "BATCH_20260419_ENT_001",
+    "source_system": "ORDER_SERVICE",
+    "file_name": "entitlements_20260419_093000.json",
+
+    "user_email": "emily.davis@yahoo.com",
+    "product_slug": "shiva-puranam",
+    "asset_name": "Shiva v1",
+    "version_number": 1,
+
+    "entitlement_status": "ACTIVE",
+    "granted_at": "2026-04-19T09:19:00Z",
+    "revoked_at": null,
+    "access_until": null,
+
+    "drm_enabled": true
+  },
+  {
+    "entitlement_id": "ENT-20260419-5003",
+    "batch_id": "BATCH_20260419_ENT_001",
+    "source_system": "ORDER_SERVICE",
+    "file_name": "entitlements_20260419_093000.json",
+
+    "user_email": "david.harris@yahoo.com",
+    "product_slug": "bhagavad-gita",
+    "asset_name": "Gita v2",
+    "version_number": 2,
+
+    "entitlement_status": "ACTIVE",
+    "granted_at": "2026-04-19T09:26:15Z",
+    "revoked_at": null,
+    "access_until": null,
+
+    "drm_enabled": true
+  },
+  {
+    "entitlement_id": "ENT-20260419-5004",
+    "batch_id": "BATCH_20260419_ENT_001",
+    "source_system": "ORDER_SERVICE",
+    "file_name": "entitlements_20260419_093000.json",
+
+    "user_email": "david.harris@yahoo.com",
+    "product_slug": "upanishads",
+    "asset_name": "Upanishads v1",
+    "version_number": 1,
+
+    "entitlement_status": "ACTIVE",
+    "granted_at": "2026-04-19T09:26:15Z",
+    "revoked_at": null,
+    "access_until": null,
+
+    "drm_enabled": false
+  },
+  {
+    "entitlement_id": "ENT-20260419-5005",
+    "batch_id": "BATCH_20260419_ENT_001",
+    "source_system": "ORDER_SERVICE",
+    "file_name": "entitlements_20260419_093000.json",
+
+    "user_email": "olivia.white@gmail.com",
+    "product_slug": "yoga-secrets",
+    "asset_name": "Yoga v1",
+    "version_number": 1,
+
+    "entitlement_status": "REVOKED",
+    "granted_at": "2026-04-19T09:28:50Z",
+    "revoked_at": "2026-04-19T11:05:05Z",
+    "access_until": null,
+
+    "drm_enabled": true
+  },
+  {
+    "entitlement_id": "ENT-20260419-5006",
+    "batch_id": "BATCH_20260419_ENT_001",
+    "source_system": "PROMO_SERVICE",
+    "file_name": "entitlements_20260419_093000.json",
+
+    "user_email": "james.lewis@gmail.com",
+    "product_slug": "shiva-puranam",
+    "asset_name": "Shiva v1",
+    "version_number": 1,
+
+    "entitlement_status": "EXPIRED",
+    "granted_at": "2026-04-10T08:00:00Z",
+    "revoked_at": null,
+    "access_until": "2026-04-18T08:00:00Z",
+
+    "drm_enabled": true
+  }
+]
